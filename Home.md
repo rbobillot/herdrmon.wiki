@@ -1,1 +1,19 @@
-Welcome to the herdrmon wiki!
+# Herdrmon LLM Wiki
+
+A cross-linked knowledge base for `herdrmon` contributors and coding agents. Kept synchronized with `mods/`, `tools/`, `layouts/`, and `KEYS.json`.
+
+## Pages
+
+- [Architecture & UI Roles](architecture-and-roles) — Layout grid (`layouts/Herdrmon-Emerald.json`), mod entrypoint (`main.js`), all 13 UI roles, and `kit.js` rendering primitives.
+- [Model & Cast](model-and-cast) — `model.js` casting, partner starter lines & evolutions, `shiny.js` 1-in-128 shiny rolls, townsfolk jobs, and `demo: true` fixtures.
+- [Spaces, Git & PRs](spaces-git-and-prs) — `spaces.js` pure logic, `gitStore` 2-phase polling & folder watches, worktree nesting, Gym PR badges, pinning, sorting, `Fly`, and `SpaceMenu`.
+- [Overworld & Weather](overworld-and-weather) — `world.js` trainer placement, tall-grass wild encounters, shiny sparkles, emotes, Groudon/Kyogre/Rayquaza weather, and animation gating.
+- [Art & Music Pipeline](art-and-music-pipeline) — `build-art.mjs` sparse decomp baking (including `shinyIconPal`), `music-index.mjs` (`ranges`/`segments`/`files`), `play.sh`, `install.sh`, and `screenshots.sh`.
+- [State & Invariants](state-and-invariants) — `shared.json` & `localStorage` keys, QuickJS step-budget limits, `checking()` / `demo` guards, verification commands, and release workflow.
+
+## Maintenance
+
+- [Wiki Log](log) — Chronological append-only log of wiki ingests, updates, and lint passes.
+- Lint script: `node tools/wiki-lint.mjs` (pass `--diff` to check whether code changes touched `docs/wiki/`).
+- GitHub Wiki sync: `node tools/wiki-sync.mjs --push` (also runs automatically on `main` via `.github/workflows/wiki-sync.yml`).
+- Agent guidance: [AGENTS.md](https://github.com/rbobillot/herdrmon/blob/main/AGENTS.md), `.cursor/rules/llm-wiki.mdc`, and `.cursor/skills/wiki/SKILL.md`.
