@@ -7,7 +7,7 @@ A cross-linked knowledge base for `herdrmon` contributors and coding agents. Kep
 - [Architecture & UI Roles](architecture-and-roles) — Canonical layout grid and hidden utility stack, compatibility alias, grouped settings/keys, mod entrypoint (`main.js`), all 19 UI roles, compact check fixtures, and `kit.js` primitives.
 - [Model & Cast](model-and-cast) — `model.js` casting (standalone agent/sub-agent Pokémon, player trainer `Brendan`/`May`, townsfolk), terminal scene-label propagation, partner lines/evolutions, shiny rolls, jobs, and demo fixtures.
 - [Spaces, Git & PRs](spaces-git-and-prs) — `spaces.js`, `gitStore`, worktrees, Gym PR badges, pinning/sorting/Fly, plus per-space Files/Changes/SAVE utility panels and visible-only read-only history.
-- [Overworld & Weather](overworld-and-weather) — shared `field.js` collision-safe placement/BFS, pure `scenes.js` activity/interaction resolution, seven baked location maps, trainer Run/Fly, encounters, weather, and Route 117 Sanctuary.
+- [Overworld & Weather](overworld-and-weather) — shared `field.js` collision-safe placement/BFS, pure `scenes.js` activity/interaction and travel-mode resolution, seven baked location maps, outdoor-only trainer Fly, encounters, weather, and Route 117 Sanctuary.
 - [Art & Music Pipeline](art-and-music-pipeline) — metadata-derived sparse map baking with asserted non-empty towns/locations, music indexing/playback, install, and privacy-safe fixture screenshots.
 - [State & Invariants](state-and-invariants) — persistent panel/Sanctuary state, keep-alive scan and visible-execution rules, opt-in network/cache bounds, check/demo privacy, updater invariants, and verification.
 
